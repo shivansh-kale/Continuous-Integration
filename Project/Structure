@@ -1,0 +1,31 @@
+student-performance-predictor/
+
+├── src/
+│   ├── train.py
+│   ├── predict.py
+│   ├── preprocess.py
+│   ├── model.py
+│   └── utils.py
+│
+├── tests/
+│   ├── test_preprocess.py
+│   ├── test_model.py
+│   ├── test_predict.py
+│   └── test_utils.py
+│
+├── data/
+│   ├── train.csv
+│   └── test.csv
+│
+├── model/
+│   └── model.pkl
+│
+├── requirements.txt
+├── Dockerfile
+├── pyproject.toml
+├── .gitignore
+├── README.md
+│
+└── .github/
+    └── workflows/
+        └── ci.yml

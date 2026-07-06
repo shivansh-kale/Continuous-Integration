@@ -1,0 +1,46 @@
+# CI Pipeline Overview
+
+```text
+Developer Push
+       │
+       ▼
+GitHub Trigger
+       │
+       ▼
+Checkout Repository
+       │
+       ▼
+Setup Python
+       │
+       ▼
+Restore Cache
+       │
+       ▼
+Install Dependencies
+       │
+       ▼
+Run Black
+       │
+       ▼
+Run Ruff
+       │
+       ▼
+Run Pytest
+       │
+       ▼
+Generate Coverage
+       │
+       ▼
+Train Model
+       │
+       ▼
+Upload model.pkl
+       │
+       ▼
+Build Docker Image
+       │
+       ▼
+Workflow Success
+
+
+
